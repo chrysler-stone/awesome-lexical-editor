@@ -18,19 +18,6 @@ A curated list of awesome libraries, plugins, examples, and resources for Lexica
 
 A curated list of awesome libraries, plugins, examples, and resources for Meta's Lexical text editor framework.
 
-## 📚 Resources and Learning
-
-### Documentation & Tools
-- **Official Documentation:** [lexical.dev](https://lexical.dev)
-- **Playground:** [playground.lexical.dev](https://playground.lexical.dev)
-- **Official GitHub Repository:** [facebook/lexical](https://github.com/facebook/lexical)
-
-### Videos (YouTube)
-*Here are some video resources to get you started:*
-- [Introduction to Lexical by Meta (Placeholder)](https://youtube.com)
-- [How to build a Notion clone with Lexical (Placeholder)](https://youtube.com)
-- *(Feel free to replace these placeholder links with the specific YouTube videos you want to feature!)*
-
 ---
 
 ## 📦 Projects and Frameworks
