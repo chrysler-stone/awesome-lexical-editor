@@ -24,6 +24,7 @@ A curated list of awesome libraries, plugins, examples, and resources for Meta's
 
 - **[facebook/lexical](https://github.com/facebook/lexical)** - Official Lexical framework by Meta.
 - **[htmujahid/shadcn-editor](https://github.com/htmujahid/shadcn-editor)** - Lexical editor with shadcn/ui components.
+- **[tszones/heroui-editor](https://github.com/tszones/heroui-editor)** - Block editor built with HeroUI v3 components, with tables, comments and suggested changes. MIT.
 - **[facebook/lexical-ios](https://github.com/facebook/lexical-ios)** - Native iOS implementation of Lexical.
 - **[ozanyurtsever/verbum](https://github.com/ozanyurtsever/verbum)** - Flexible rich text editor based on Lexical.
 - **[umaranis/svelte-lexical](https://github.com/umaranis/svelte-lexical)** - Svelte bindings for Lexical.
