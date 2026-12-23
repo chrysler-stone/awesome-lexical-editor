@@ -42,6 +42,7 @@ A curated list of awesome libraries, plugins, examples, and resources for Meta's
 - **[seyamali/aurelia-editor](https://github.com/seyamali/aurelia-editor)** - Framework-agnostic CMS editor.
 - **[hashbite/strapi-plugin-lexical](https://github.com/hashbite/strapi-plugin-lexical)** - Strapi CMS Lexical field.
 - **[mrdiyorbek-juraev/typix](https://github.com/mrdiyorbek-juraev/typix)** - Headless Lexical framework.
+- **[plandalf/lexical-plandalf](https://github.com/plandalf/lexical-plandalf)** - Buy button, inline checkout and deadline timer nodes for Lexical.
 
 ---
 
